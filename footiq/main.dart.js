@@ -27610,7 +27610,7 @@ break}n=$.a8()
 if(m){m=$.aK().b
 m===$&&A.b()}else m=null
 s=3
-return A.i(m.rU("profiles").lH(0,A.S(["id",o.a,"username",a,"trophies",B.h.ai(n.r,0,500),"coins",B.h.ai(n.w,0,5e4),"progress",n.l4()],t.N,t.K)),$async$SB)
+return A.i(m.rU("profiles").lH(0,A.S(["id",o.a,"username",a,"trophies",B.h.ai(n.r,0,500),"coins",B.h.ai(n.w,0,5e4),"progress",n.l4(),"avatar",n.fy],t.N,t.K)),$async$SB)
 case 3:case 1:return A.o(q,r)}})
 return A.p($async$SB,r)},
 kq(){var s=0,r=A.q(t.H),q,p=2,o=[],n,m,l,k,j,i,h,g,f,e
@@ -109949,7 +109949,7 @@ h=c.a
 e=h[1]
 b=h[2]
 a=h[3]
-n.push(new A.co(60,1010+i.a*150,a0,a0,960,132,new A.aaE(f,e,b,a,h[4],a0),a0))}return A.ha("bg_main.webp",8,A.a([r,o,a4,A.q4(4*p,n)],m),a0,120,!1,B.w0,!0,!1)}}
+n.push(new A.co(60,1010+i.a*176,a0,a0,960,156,new A.aaE(f,e,b,a,h[4],a0),a0))}return A.ha("bg_main.webp",8,A.a([r,o,a4,A.q4(4*p,n)],m),a0,120,!1,B.w0,!0,!1)}}
 A.awS.prototype={
 $2(a,b){return this.a.ay_(a,$.a8())},
 $S:59}
