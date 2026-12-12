@@ -101749,7 +101749,7 @@ $S:0}
 A.aJX.prototype={
 $0(){var s=this.a.c
 s.toString
-return A.qb(s,"acik_artirma",!1)},
+return A.qb(s,"acik_artirma",!0)},
 $S:0}
 A.aJY.prototype={
 $0(){return this.a.qM(B.fg)},
@@ -106087,7 +106087,7 @@ apP(a){return"Your opponent: "+a},
 apQ(a){return"Tournament prize: +"+a+" coins"},
 gapR(){return"QUARTER-FINAL"},
 gapS(){return"SEMI-FINAL"},
-gapT(){return"16-player knockout: Who Am I, Euro Nights and Which Club mixed. Win your way to the final."},
+gapT(){return"16-player knockout: mixed questions, all the way to the final."},
 gapU(){return"16 players \xb7 6 mixed questions"},
 gapV(){return"?"},
 gBF(){return"TOURNAMENT"},
@@ -106988,7 +106988,7 @@ apP(a){return"Rakibin: "+a},
 apQ(a){return"Turnuva \xf6d\xfcl\xfc: +"+a+" coin"},
 gapR(){return"\xc7EYREK F\u0130NAL"},
 gapS(){return"YARI F\u0130NAL"},
-gapT(){return"16 ki\u015filik eleme: Ben Kimim, Devler Ligi ve Hangi Tak\u0131m kar\u0131\u015f\u0131k. Kazan, finale y\xfcr\xfc."},
+gapT(){return"16 ki\u015filik eleme turnuvas\u0131: kar\u0131\u015f\u0131k sorularla finale y\xfcr\xfc."},
 gapU(){return"16 ki\u015fi \xb7 6 kar\u0131\u015f\u0131k soru"},
 gapV(){return"?"},
 gBF(){return"TURNUVA"},
@@ -118138,7 +118138,7 @@ A.b0G.prototype={
 $0(){return A.aO(this.a,!1).aN()},
 $S:0}
 A.b0H.prototype={
-$0(){return A.qb(this.a,"turnuva",!1)},
+$0(){return A.qb(this.a,"turnuva",!0)},
 $S:0}
 A.b0F.prototype={
 $0(){var s=this.a
