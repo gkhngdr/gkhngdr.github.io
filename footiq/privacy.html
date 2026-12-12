@@ -43,9 +43,9 @@
         <li><em>iOS and Android app:</em> your speech is converted to text by your device's
           own speech recognition (Apple or Google); only the text reaches us.</li>
         <li><em>Web version (iPhone/iPad browser):</em> a recording of up to 8 seconds is sent
-          through our server to our speech-recognition provider <strong>fal.ai</strong> to be
-          transcribed. It is used only for this; we do not store it, and fal.ai keeps it only
-          briefly to provide the service.</li>
+          through our server to our speech-recognition provider <strong>Groq</strong> (backup:
+          <strong>fal.ai</strong>) to be transcribed. It is used only for this; we do not store it,
+          and the provider keeps it only briefly to provide the service.</li>
       </ul>
       The transcribed answer is used to check whether it is correct. Unrecognised answers may
       be stored anonymously to improve recognition.</li>
@@ -64,7 +64,7 @@
   <h2>3. Service providers</h2>
   <p>Account and game data are stored on <strong>Supabase</strong>. The web version is served
   by <strong>GitHub Pages</strong>. Voice answers in the web version are transcribed by
-  <strong>fal.ai</strong>. These providers process data only to run the service.</p>
+  <strong>Groq</strong> (backup: <strong>fal.ai</strong>). These providers process data only to run the service.</p>
 
   <h2>4. Retention and deletion</h2>
   <ul>
